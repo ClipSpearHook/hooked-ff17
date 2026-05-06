@@ -1,4 +1,4 @@
-
+rare hooked Script offers the most advanced hooked Script, with no clip and auto-upgrade. Perfect for dominating any match.
 
 
 
